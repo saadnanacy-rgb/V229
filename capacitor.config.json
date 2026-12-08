@@ -1,0 +1,10 @@
+{
+  "appId": "com.sanad.accounts",
+  "appName": "Sanad Accounts",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "backgroundColor": "#06080D",
+    "allowMixedContent": false
+  }
+}
